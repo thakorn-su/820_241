@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>FIFA Sign Up</title>
+
+<style>
+body {
+    font-family: Arial;
+    padding: 40px;
+    color: #172033;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+}
+
+label {
+    display: block;
+    margin-top: 25px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 13px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+}
+
+button {
+    width: 100%;
+    padding: 16px;
+    margin-top: 35px;
+    background: #0879b9;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 18px;
+}
+
+.footer {
+    text-align: center;
+    margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<p align="right">Already have an account? <a href="#">Sign in</a></p>
+
+<h1>Sign Up</h1>
+<p>Step 1 of 2</p>
+<h3>Personal details</h3>
+
+<form>
+<label>First Name</label>
+<input type="text" placeholder="First Name">
+
+<label>Email</label>
+<input type="email" placeholder="Email">
+<p>This will be your FIFA ID</p>
+
+<label>Gender</label>
+<select>
+<option>Select your gender</option>
+<option>Male</option>
+<option>Female</option>
+</select>
+
+<label>Date of Birth</label>
+<input type="date">
+
+<label>Country of Residence</label>
+<select>
+<option>Choose country</option>
+<option>Thailand</option>
+<option>Japan</option>
+</select>
+
+<label>Preferred Communication Language</label>
+<select>
+<option>Choose language</option>
+<option>English</option>
+<option>Thai</option>
+</select>
+
+<button type="submit">Continue</button>
+</form>
+
+<div class="footer">
+<a href="#">Terms</a> | <a href="#">Privacy</a>
+</div>
+
+</div>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</body>
+</html>
